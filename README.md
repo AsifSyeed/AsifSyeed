@@ -11,6 +11,11 @@
 
 - ⚡ Fun fact: **Music enthusiast, mostly metalhead. So if you are into metal, hit me up!**
 
+<h3 align="center">🎧 Now playing</h3>
+<p align="center">
+<a href="https://novatorem-asifsyeed.vercel.app/redirect"><img src="https://novatorem-asifsyeed.vercel.app/api/spotify?background_type=blur_dark&border_color=ffffff" alt="Currently playing on Spotify" width="540" /></a>
+</p>
+
 <h3 align="center">Connect with me</h3>
 <p align="center">
 <a href="https://twitter.com/asifsyeed5" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="asifsyeed5" height="30" width="40" /></a>
