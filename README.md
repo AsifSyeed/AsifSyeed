@@ -1,9 +1,13 @@
 <h1 align="center">Hi 👋, I'm Asif</h1>
-<h3 align="center">iOS | Fintech | RedDot</h3>
+<h3 align="center">Full Stack | Fintech | Audio plugins | EzyCollect</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=asifsyeed&label=Profile%20views&color=0e75b6&style=flat" alt="asifsyeed" /> </p>
 
-- 🌱 I’m currently working with **Swift**
+- 🔭 I’m currently a **Full Stack Engineer** at **EzyCollect**, working with **Java** and **React**
+
+- 🎸 On the side I build **Audio Unit plugins with JUCE (C++)** that I use in Logic Pro
+
+- 🤝 Contributing to open source, most recently **Rust** in [warpdotdev/warp](https://github.com/warpdotdev/warp/pull/16873)
 
 - 📫 How to reach me: **asifsyeed666@gmail.com**
 
@@ -22,14 +26,26 @@
 </p>
 <br>
 <br>
-<p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=asifsyeed&" alt="asifsyeed" /></p>
-<br>
+<h2 align="left">Featured projects</h2>
+
+- [**Tonechain**](https://github.com/AsifSyeed/tonechain): a pedalboard for your Audio Units. Load AU effects as stompboxes, reorder by drag, switch them with a MIDI footswitch. Runs in Logic Pro or standalone.
+- [**noob-od**](https://github.com/AsifSyeed/noob-od): an overdrive pedal plugin for guitar and bass, built with JUCE to learn DSP.
+- [**MediMind**](https://github.com/AsifSyeed/MediMind): a medication reminder app (Expo, SQLite, push notifications, dose history).
+- [**payment-application**](https://github.com/AsifSyeed/payment-application): a full stack payment app demo (Spring Boot, React, Vite, Tailwind).
+
+<h2 align="left">Open source</h2>
+
+- [warpdotdev/warp#16873](https://github.com/warpdotdev/warp/pull/16873): make file paths clickable with Cmd/Ctrl+click in full-screen terminal apps like Claude Code and Codex (Rust).
+
 <br>
 
 <h2 align="left">Languages and Tools:</h2>
 <br>
 <h3 align="left"><u>Programming Languages</u></h3>
-<p align="left">  <a href="https://developer.apple.com/swift/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<p align="left">  <a href="https://developer.apple.com/swift/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> <a href="https://isocpp.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.rust-lang.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" alt="rust" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+
+<h3 align="left"><u>Frontend Development</u></h3>
+<p align="left"> <a href="https://react.dev/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40"/> </a> </p>
 
 <h3 align="left"><u>Backend Development</u></h3>
 <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
