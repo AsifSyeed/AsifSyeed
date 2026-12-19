@@ -7,8 +7,6 @@
 
 - 🎸 On the side I build **Audio Unit plugins with JUCE (C++)** that I use in Logic Pro
 
-- 🤝 Contributing to open source, most recently **Rust** in [warpdotdev/warp](https://github.com/warpdotdev/warp/pull/16873)
-
 - 📫 How to reach me: **asifsyeed666@gmail.com**
 
 - ⚡ Fun fact: **Music enthusiast, mostly metalhead. So if you are into metal, hit me up!**
